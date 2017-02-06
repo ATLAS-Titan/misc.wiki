@@ -4,6 +4,7 @@ This page contains links to meeting reports and data for the ATLAS projects.
 # Meeting reports and material: 
 
 * [Meetings](https://github.com/ATLAS-Titan/misc/wiki/Meetings-of-the-ATLAS-project)
+* [Meetings scheme](https://github.com/ATLAS-Titan/misc/wiki/Meeting-scheme)
 
 ***
 
