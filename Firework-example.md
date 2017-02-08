@@ -57,6 +57,10 @@ To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS
 
 python example.py <# gromacs simulations> <# cores of the pilot>
 
+## To know more about Radical Pilot:
+
+[Documentation](http://radicalpilot.readthedocs.io/en/latest/)
+
 
 
 
