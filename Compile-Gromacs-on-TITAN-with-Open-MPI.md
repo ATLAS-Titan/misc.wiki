@@ -1,9 +1,15 @@
 `module swap PrgEnv-pgi PrgEnv-gnu`
+
 `module load cmake`
+
 `module load boost`
+
 `module load fftw`
+
 `module load cudatoolkit`
+
 `module use --append /lustre/atlas/world-shared/bip103/modules`
+
 `module load openmpi/STATIC`
 
 `cmake .. -DBUILD_SHARED_LIBS=OFF -DGMX_BUILD_SHARED_EXE=OFF -DGMX_MPI=ON -DGMX_GPU=ON -DGMX_SIMD=AVX_128_FMA -DGMX_FFT_LIBRARY=fftw3 -DGMX_DOUBLE=OFF -DFFTWF_INCLUDE_DIR=$FFTW_INC -DFFTWF_LIBRARY=$FFTW_DIR/libfftw3f.a -DCMAKE_C_COMPILER=mpicc -DCMAKE_CXX_COMPILER=mpiCC -DCMAKE_SKIP_RPATH=YES`
