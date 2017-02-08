@@ -1,3 +1,5 @@
+## Compiling of Gromacs 5.1.4 on TITAN with Open-MPI
+
 `module swap PrgEnv-pgi PrgEnv-gnu`
 
 `module load cmake`
