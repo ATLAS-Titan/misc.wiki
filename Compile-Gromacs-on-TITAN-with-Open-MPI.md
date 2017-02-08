@@ -30,9 +30,10 @@
 
 `DCMAKE_SKIP_RPATH=YES -DCMAKE_INSTALL_PREFIX=\<DESTINATION PATH\>`
 
-**Note that:
-  1. The command must be written on a single line
-  2. you have to set the path of the option -DCMAKE_INSTALL_PREFIX**
+**Note that:**
+  1. **cmake must be written with all the options on a single line
+  2. **you have to set the path of the option -DCMAKE_INSTALL_PREFIX**
+
 `make`
 
 `make install`
