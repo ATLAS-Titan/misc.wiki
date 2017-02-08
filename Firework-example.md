@@ -1,15 +1,66 @@
-## How to use Radical Pilot on ORNL's TITAN
+# How to use Radical Pilot on ORNL's TITAN
 
-## Environment Variables
+## Module Loading for the creation of the virtualenv
+`module load python`
+
+`module load python_setuptools`
+
+`module load python_virtualenv`
+
+`module load python_pip`
+
+## Download from git hub
+
+`git clone https://github.com/radical-cybertools/radical.pilot` **branch:** `devel`
+
+`git clone https://github.com/radical-cybertools/radical.utils` **branch:** `devel`
+
+`git clone https://github.com/radical-cybertools/saga-python` **branch:** `devel`
+
+
+## Creation of the virtualenv
+
+`virtualenv <name>`
+
+
+## Activate the virtualenv
+
+`source <name>/bin/activate`
+
+## Installation of all the requirements in the virtualenv (Assuming radical-utils, saga-python and radical-pilot in the same directory)
+
+`pip install radical-utils/ saga-python/ radical-pilot/`
+
+## Setting of Environment Variables
 `export export LD PRELOAD=/lib64/librt.so.1`
 ### MongoDB URL (To change)
-`export RADICAL_PILOT_DBURL=`
+`export RADICAL_PILOT_DBURL=**<Mongo db url>**`
 
-# Module Loading for the creation of the virtualenv
-`module load python`
-`module load python_setuptools`
-`module load python_virtualenv`
-`module load python_pip`
+## Download of the example
+
+`git clone https://github.com/ATLAS-Titan/misc/tree/master/fireworks`
+
+
+
+## Test if gromacs is accessible 
+Try to reach the executable at:
+
+`/lustre/atlas/scratch/aleang9/csc108/gromacs/bin/gmx_mpi`
+
+if it is not accessible. Change the path at line **5** in CUDef.py
+
+**Note that an Open-MPI version of gromacs must be used. Cray-MPI is not orte compatible. Thus, the module available on TITAN cannot be used**
+
+To compile your own Open-MPI gromacs: [Compile Gromacs with Open-MPI on TITAN]()
+ 
+## Run the example (with the virtualenv active)
+
+python example.py <# gromacs simulations> <# cores of the pilot>
+
+
+
+
+
 
 
 
