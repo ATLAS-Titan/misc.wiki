@@ -58,6 +58,8 @@ If the executable is not accessible then change the path at line **5** in CUDef.
 
 To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS-Titan/misc/wiki/Compile-Gromacs-on-TITAN-with-Open-MPI)
  
+**Note that by switching the comment between lines 95 and 96, it is also possible to run /bin/date**
+
 ## Run the example (with the virtualenv active)
 
 python example.py <# gromacs simulations> <# cores of the pilot>
