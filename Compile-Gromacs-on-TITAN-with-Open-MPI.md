@@ -20,6 +20,8 @@
 
 `cd gromacs-5.1.4/`
 
+***
+
 `cmake . -DBUILD_SHARED_LIBS=OFF -DGMX_BUILD_SHARED_EXE=OFF -DGMX_MPI=ON -DGMX_GPU=ON` 
 
 `-DGMX_SIMD=AVX_128_FMA -DGMX_FFT_LIBRARY=fftw3 -DGMX_DOUBLE=OFF` 
@@ -29,6 +31,8 @@
 `-DCMAKE_C_COMPILER=mpicc -DCMAKE_CXX_COMPILER=mpiCC` 
 
 `DCMAKE_SKIP_RPATH=YES -DCMAKE_INSTALL_PREFIX=\<DESTINATION PATH\>`
+
+***
 
 **Note that:**
   1. **cmake must be written with all the options on a single line
