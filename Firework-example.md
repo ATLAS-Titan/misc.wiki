@@ -47,7 +47,7 @@ Try to reach the executable at:
 
 `/lustre/atlas/scratch/aleang9/csc108/gromacs/bin/gmx_mpi`
 
-if it is not accessible. Change the path at line **5** in CUDef.py
+If the executable is not accessible then change the path at line **5** in CUDef.py
 
 **Note that an Open-MPI version of gromacs must be used. Cray-MPI is not orte compatible. Thus, the module available on TITAN cannot be used**
 
