@@ -43,7 +43,8 @@ The example consider a single thread gromacs simulation as a CU. The number of C
 
 ## Download of the example
 
-`git clone https://github.com/ATLAS-Titan/misc/tree/master/fireworks`
+`git clone https://github.com/ATLAS-Titan/misc/`
+`cd misc`
 
 
 
