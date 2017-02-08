@@ -1,4 +1,4 @@
-## Compiling of Gromacs 5.1.4 on TITAN with Open-MPI
+## Downloading and Compiling of Gromacs 5.1.4 on TITAN with Open-MPI
 
 `module swap PrgEnv-pgi PrgEnv-gnu`
 
@@ -14,7 +14,13 @@
 
 `module load openmpi/STATIC`
 
-`cmake .. -DBUILD_SHARED_LIBS=OFF -DGMX_BUILD_SHARED_EXE=OFF -DGMX_MPI=ON -DGMX_GPU=ON -DGMX_SIMD=AVX_128_FMA -DGMX_FFT_LIBRARY=fftw3 -DGMX_DOUBLE=OFF -DFFTWF_INCLUDE_DIR=$FFTW_INC -DFFTWF_LIBRARY=$FFTW_DIR/libfftw3f.a -DCMAKE_C_COMPILER=mpicc -DCMAKE_CXX_COMPILER=mpiCC -DCMAKE_SKIP_RPATH=YES`
+`wget ftp://ftp.gromacs.org/pub/gromacs/gromacs-5.1.4.tar.gz`
+
+`tar xf gromacs-5.1.4.tar.gz`
+
+`cd gromacs-5.1.4/`
+
+`cmake . -DBUILD_SHARED_LIBS=OFF -DGMX_BUILD_SHARED_EXE=OFF -DGMX_MPI=ON -DGMX_GPU=ON -DGMX_SIMD=AVX_128_FMA -DGMX_FFT_LIBRARY=fftw3 -DGMX_DOUBLE=OFF -DFFTWF_INCLUDE_DIR=$FFTW_INC -DFFTWF_LIBRARY=$FFTW_DIR/libfftw3f.a -DCMAKE_C_COMPILER=mpicc -DCMAKE_CXX_COMPILER=mpiCC -DCMAKE_SKIP_RPATH=YES`
 
 `-DCMAKE_INSTALL_PREFIX=<DESTINATION PATH>`
 
