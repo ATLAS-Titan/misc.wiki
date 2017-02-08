@@ -11,3 +11,6 @@ This page contains links to meeting reports and data for the ATLAS projects.
 # Analysis and data:
 
 * [Titan's batch queue](https://github.com/ATLAS-Titan/misc/wiki/TITAN's-batch-queue)
+
+# Other
+* [Firework Example](https://github.com/ATLAS-Titan/misc/wiki/firework)
