@@ -13,5 +13,5 @@ This page contains links to meeting reports and data for the ATLAS projects.
 * [Titan's batch queue](https://github.com/ATLAS-Titan/misc/wiki/TITAN's-batch-queue)
 
 # Other
-* [Firework Example](https://github.com/ATLAS-Titan/misc/wiki/How-to-set-RP-on-TITAN)
+* [How to set RP on TITAN (plus example)](https://github.com/ATLAS-Titan/misc/wiki/How-to-set-RP-on-TITAN)
 * [Compile Gromacs on TITAN](https://github.com/ATLAS-Titan/misc/wiki/Compile-Gromacs-on-TITAN-with-Open-MPI)
