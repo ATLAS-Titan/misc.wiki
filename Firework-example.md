@@ -1,4 +1,4 @@
-# How to use Radical Pilot on ORNL's TITAN
+# How to set Radical Pilot on ORNL's TITAN
 
 ## Module Loading for the creation of the virtualenv
 `module load python`
@@ -35,6 +35,11 @@
 `export export LD PRELOAD=/lib64/librt.so.1`
 ### MongoDB URL (To change)
 `export RADICAL_PILOT_DBURL=<Mongo db url>`
+
+
+# Run an example (Gromacs simulation)
+
+The example consider a single thread gromacs simulation as a CU. The number of CUs and the number of cores can be set by the user
 
 ## Download of the example
 
