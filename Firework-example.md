@@ -51,7 +51,7 @@ if it is not accessible. Change the path at line **5** in CUDef.py
 
 **Note that an Open-MPI version of gromacs must be used. Cray-MPI is not orte compatible. Thus, the module available on TITAN cannot be used**
 
-To compile your own Open-MPI gromacs: [Compile Gromacs with Open-MPI on TITAN]()
+To compile your own Open-MPI gromacs follow [this link]()
  
 ## Run the example (with the virtualenv active)
 
