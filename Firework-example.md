@@ -34,7 +34,7 @@
 ## Setting of Environment Variables
 `export export LD PRELOAD=/lib64/librt.so.1`
 ### MongoDB URL (To change)
-`export RADICAL_PILOT_DBURL=**<Mongo db url>**`
+`export RADICAL_PILOT_DBURL=<Mongo db url>`
 
 ## Download of the example
 
@@ -51,7 +51,7 @@ if it is not accessible. Change the path at line **5** in CUDef.py
 
 **Note that an Open-MPI version of gromacs must be used. Cray-MPI is not orte compatible. Thus, the module available on TITAN cannot be used**
 
-To compile your own Open-MPI gromacs follow [this link]()
+To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS-Titan/misc/wiki/Compile-Gromacs-on-TITAN-with-Open-MPI)
  
 ## Run the example (with the virtualenv active)
 
