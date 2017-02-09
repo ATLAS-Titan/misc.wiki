@@ -69,17 +69,21 @@ To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS
  
 **Note that by switching the comment between lines 95 and 96, it is also possible to run /bin/date**
 
-## **Example**
+## Example
+
 **Execute gromacs simulation**
-``
+
+`
 cud = CUDef.createGromacsCU(1)              
 #cud = CUDef.createDateCU() 
-``
+`
+
 **Execute /bin/date**
-``
+
+`
 #cud = CUDef.createGromacsCU(1)              
 cud = CUDef.createDateCU() 
-``
+`
 
 ## Run the example (with the virtualenv active)
 
