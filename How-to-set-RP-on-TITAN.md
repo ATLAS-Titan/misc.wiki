@@ -73,19 +73,13 @@ To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS
 
 1. Execute gromacs simulation
 
-`
-cud = CUDef.createGromacsCU(1)              
-
-\#cud = CUDef.createDateCU()
-`
+DO NOT comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L95)
+Comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L96)
 
 2. Execute /bin/date
 
-`
-\#cud = CUDef.createGromacsCU(1)              
-
-cud = CUDef.createDateCU() 
-`
+Comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L95)
+DO NOT comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L96)
 
 ## Run the example (with the virtualenv active)
 
