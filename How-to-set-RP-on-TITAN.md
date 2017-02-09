@@ -46,7 +46,7 @@ This tutorial aims to provide a 5 minute introduction to RADICAL-Pilot and its a
 
 # Run an example (Gromacs simulation)
 
-The example consider a single thread gromacs simulation as a CU. The number of CUs and the number of cores can be set by the user
+The example consider a single thread gromacs simulation as a CU. The number of CUs and the number of cores can be set by the user. If the user does not set the parameters, the script runs 128 CUs on 128 cores by default.
 
 ## Download of the example
 
