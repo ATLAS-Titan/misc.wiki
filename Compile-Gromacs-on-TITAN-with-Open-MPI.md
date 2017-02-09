@@ -30,7 +30,7 @@
 
 `-DCMAKE_C_COMPILER=mpicc -DCMAKE_CXX_COMPILER=mpiCC` 
 
-`DCMAKE_SKIP_RPATH=YES -DCMAKE_INSTALL_PREFIX=\<DESTINATION PATH\>`
+`-DCMAKE_SKIP_RPATH=YES -DCMAKE_INSTALL_PREFIX=\<DESTINATION PATH\>`
 
 **Note that:**
   1. **This command must be written with all the options on a single line**
