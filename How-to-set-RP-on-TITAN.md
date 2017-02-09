@@ -71,13 +71,13 @@ To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS
 
 ## Example
 
-1. Execute gromacs simulation
+**Execute gromacs simulation**
 
 DO NOT comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L95)
 
 Comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L96)
 
-2. Execute /bin/date
+**Execute /bin/date**
 
 Comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L95)
 
