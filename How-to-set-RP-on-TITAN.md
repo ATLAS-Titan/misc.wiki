@@ -39,9 +39,10 @@ This tutorial aims to provide a 5 minute introduction to RADICAL-Pilot and its a
 
 ## Setting of Environment Variables
 `export export LD PRELOAD=/lib64/librt.so.1`
-### MongoDB URL (To change)
-`export RADICAL_PILOT_DBURL=<Mongo db url>`
+### MongoDB URL 
+`export RADICAL_PILOT_DBURL=mongodb://144.76.72.175/alessio
 
+**Please note that this database url is available for small tests. Use your own database for large experimental campaigns**
 
 # Run an example (Gromacs simulation)
 
@@ -67,6 +68,18 @@ If the executable is not accessible then change the path at line **5** in CUDef.
 To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS-Titan/misc/wiki/Compile-Gromacs-on-TITAN-with-Open-MPI)
  
 **Note that by switching the comment between lines 95 and 96, it is also possible to run /bin/date**
+
+## **Example**
+**Execute gromacs simulation**
+``
+cud = CUDef.createGromacsCU(1)              
+#cud = CUDef.createDateCU() 
+``
+**Execute /bin/date**
+``
+#cud = CUDef.createGromacsCU(1)              
+cud = CUDef.createDateCU() 
+``
 
 ## Run the example (with the virtualenv active)
 
