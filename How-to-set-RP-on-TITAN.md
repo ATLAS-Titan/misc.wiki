@@ -24,6 +24,7 @@ This tutorial aims to provide a 5 minute introduction to RADICAL-Pilot and its a
 `git clone https://github.com/radical-cybertools/saga-python` **branch:** `devel`
 
 
+
 ## Creation of the virtualenv
 
 `virtualenv <name>`
@@ -33,16 +34,17 @@ This tutorial aims to provide a 5 minute introduction to RADICAL-Pilot and its a
 
 `source <name>/bin/activate`
 
-## Installation of all the requirements in the virtualenv (Assuming radical-utils, saga-python and radical-pilot in the same directory)
-
-`pip install radical-utils/ saga-python/ radical-pilot/`
-
 ## Setting of Environment Variables
 `export export LD PRELOAD=/lib64/librt.so.1`
 ### MongoDB URL 
 `export RADICAL_PILOT_DBURL=mongodb://144.76.72.175/alessio`
 
 **Please note that this database url is available for small tests. Use your own database for large experimental campaigns**
+
+## Installation of all the requirements in the virtualenv (Assuming radical-utils, saga-python and radical-pilot in the same directory)
+
+`pip install radical-utils/ saga-python/ radical-pilot/`
+
 
 # Run an example (Gromacs simulation)
 
