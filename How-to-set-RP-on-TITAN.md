@@ -35,7 +35,7 @@ This tutorial aims to provide a 5 minute introduction to RADICAL-Pilot and its a
 `source <name>/bin/activate`
 
 ## Setting of Environment Variables
-`export export LD PRELOAD=/lib64/librt.so.1`
+`export export LD_PRELOAD=/lib64/librt.so.1`
 ### MongoDB URL 
 `export RADICAL_PILOT_DBURL=mongodb://144.76.72.175/alessio`
 
