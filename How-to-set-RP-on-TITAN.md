@@ -75,15 +75,15 @@ To compile your own Open-MPI gromacs follow [this link](https://github.com/ATLAS
 
 **Execute gromacs simulation**
 
-DO NOT comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L95)
+DO NOT comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L100)
 
-Comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L96)
+Comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L101)
 
 **Execute /bin/date**
 
-Comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L95)
+Comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L100)
 
-DO NOT comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L96)
+DO NOT comment this line [line](https://github.com/ATLAS-Titan/misc/blob/master/fireworks/example.py#L101)
 
 ## Run the example (with the virtualenv active)
 
