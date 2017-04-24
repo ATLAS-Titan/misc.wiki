@@ -9,11 +9,8 @@
 `module load fftw`
 
 `module load cudatoolkit`
-
-`module use --append /lustre/atlas/world-shared/bip103/modules`
-
-`module load openmpi/STATIC`
-
+`module use /lustre/atlas/world-shared/csc230/openmpi/modules/`
+`module load openmpi/2017_03_24_6da4dbb-unsorted`
 `wget ftp://ftp.gromacs.org/pub/gromacs/gromacs-5.1.4.tar.gz`
 
 `tar xf gromacs-5.1.4.tar.gz`
