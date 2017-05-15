@@ -9,6 +9,7 @@
 `module load fftw`
 
 `module load cudatoolkit`
+
 `module use --append /lustre/atlas/world-shared/csc230/openmpi/modules/`
 
 `module load openmpi/2017_05_04_539f71d`
