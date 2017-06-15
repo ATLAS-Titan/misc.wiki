@@ -6,7 +6,7 @@ tar xf gromacs-5.1.4.tar.gz
 cd gromacs-5.1.4/
 ```
 
-## Compiling Gromacs 5.1.4 on TITAN with Open-MPI
+## Compiling Gromacs 5.1.4 with Open-MPI
 
 ```
 module swap PrgEnv-pgi PrgEnv-gnu
